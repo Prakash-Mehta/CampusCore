@@ -22,7 +22,7 @@ import org.springframework.web.cors.*;
 import com.campuscore.dto.ApiResponse;
 import com.campuscore.security.CustomUserDetailsService;
 import com.campuscore.security.JwtAuthenticationFilter;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.RequiredArgsConstructor;
@@ -38,7 +38,7 @@ public class SecurityConfig {
 
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
     private final CustomUserDetailsService customUserDetailsService;
-    private final ObjectMapper objectMapper;
+    private final JsonMapper jsonMapper;
 
     // Comma-separated list of origins allowed to call this API. Defaults cover
     // local frontend dev servers; in production, set CORS_ALLOWED_ORIGINS to the
@@ -100,7 +100,7 @@ public class SecurityConfig {
                         body.setSuccess(false);
                         body.setMessage("Unauthorized: valid Bearer token required");
 
-                        objectMapper.writeValue(response.getWriter(), body);
+                        jsonMapper.writeValue(response.getWriter(), body);
                     }))
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/auth/**").permitAll()
