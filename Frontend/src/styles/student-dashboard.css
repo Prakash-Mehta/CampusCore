@@ -1,0 +1,199 @@
+/* =========================================================
+   Student Dashboard — scoped styles
+   Every rule is namespaced under .student-dashboard so this
+   file cannot affect the Admin or Teacher dashboards, which
+   do not use this class.
+   ========================================================= */
+
+.student-dashboard {
+  max-width: 1140px;
+}
+
+/* ---------- Header ---------- */
+.student-dashboard .sd-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  margin-bottom: 0.25rem;
+}
+
+.student-dashboard .sd-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 0.15rem;
+}
+
+.student-dashboard .sd-subtitle {
+  color: #6c757d;
+  font-size: 0.95rem;
+}
+
+.student-dashboard .sd-header {
+  margin-bottom: 1.5rem;
+}
+
+/* ---------- Section headings ---------- */
+.student-dashboard .sd-section {
+  margin-bottom: 2rem;
+}
+
+.student-dashboard .sd-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #495057;
+  margin-bottom: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.student-dashboard .sd-notif-count {
+  font-size: 0.7rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+/* ---------- Summary stat cards ---------- */
+.student-dashboard .sd-stat-card {
+  height: 100%;
+}
+
+.student-dashboard .sd-stat-card .card-body {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+}
+
+.student-dashboard .sd-stat-icon-wrap {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+.student-dashboard .sd-stat-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #212529;
+  line-height: 1.1;
+}
+
+.student-dashboard .sd-stat-label {
+  font-size: 0.75rem;
+  color: #6c757d;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-top: 0.15rem;
+}
+
+/* ---------- Quick action tiles ---------- */
+.student-dashboard .sd-quick-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 100%;
+  min-height: 96px;
+  padding: 1rem 0.75rem;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid #edf0f3;
+  text-decoration: none;
+  color: #343a40;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.student-dashboard .sd-quick-action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-color: transparent;
+  color: #212529;
+}
+
+.student-dashboard .sd-quick-action i {
+  font-size: 1.5rem;
+}
+
+.student-dashboard .sd-quick-action .sd-quick-sub {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #6c757d;
+}
+
+/* ---------- Notifications ---------- */
+.student-dashboard .sd-notif-card {
+  overflow: hidden;
+}
+
+.student-dashboard .sd-notif-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+}
+
+.student-dashboard .sd-notif-type {
+  font-size: 0.68rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.student-dashboard .sd-notif-message {
+  font-size: 0.88rem;
+  margin-left: 0.4rem;
+}
+
+.student-dashboard .sd-notif-time {
+  font-size: 0.72rem;
+  color: #adb5bd;
+  margin-top: 0.15rem;
+}
+
+.student-dashboard .sd-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 2rem 1rem;
+  color: #adb5bd;
+  font-size: 0.9rem;
+}
+
+.student-dashboard .sd-empty-state i {
+  font-size: 1.75rem;
+}
+
+/* ---------- Responsive tweaks ---------- */
+@media (max-width: 576px) {
+  .student-dashboard .sd-title {
+    font-size: 1.35rem;
+  }
+
+  .student-dashboard .sd-stat-value {
+    font-size: 1.15rem;
+  }
+
+  .student-dashboard .sd-quick-action {
+    min-height: 84px;
+    font-size: 0.8rem;
+  }
+
+  .student-dashboard .sd-quick-action i {
+    font-size: 1.3rem;
+  }
+}
