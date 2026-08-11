@@ -49,7 +49,7 @@ Optional (these *do* have defaults):
 | `DB_PORT` | `3306` | MySQL port |
 | `DB_NAME` | `campuscore2` | MySQL database name |
 | `DB_USERNAME` | `root` | MySQL user |
-| `PORT` | `9090` | HTTP port the app listens on (Railway sets this automatically) |
+| `PORT` | `9090` | HTTP port the app listens on (Render sets this automatically) |
 | `FRONTEND_URL` | `http://localhost:5173` | Used to build password-reset links |
 | `CORS_ALLOWED_ORIGINS` | `http://localhost:3000,http://localhost:3001,http://localhost:5173` | Comma-separated origins allowed to call this API |
 | `ADMIN_USERNAME` | `admin` | Seeded Admin's username (see [Default Admin Account](#default-admin-account)) |
@@ -64,7 +64,7 @@ DB_PASSWORD=your_mysql_password MAIL_USERNAME=you@gmail.com MAIL_PASSWORD=your_a
 
 The API will start on `http://localhost:9090`
 
-For Railway/Vercel deployment, see [`DEPLOYMENT.md`](../DEPLOYMENT.md) at the repo root.
+For Render/Vercel deployment, see [`DEPLOYMENT.md`](../DEPLOYMENT.md) at the repo root.
 
 ## API Endpoints
 
